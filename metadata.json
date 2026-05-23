@@ -1,0 +1,6 @@
+{
+  "name": "Fitjiyo Fitness",
+  "description": "Female Exclusive Gym website in Vadodara, Gujarat, featuring premium fitness programs, class booking, and support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
